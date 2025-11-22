@@ -1,7 +1,7 @@
 user_info = {}
 count =0
 END_PROGRAM = "STOP"
-LIMIT = 10
+LIMIT = 8
 
 while (count < LIMIT):
   
